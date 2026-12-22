@@ -9,7 +9,7 @@
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiI+PHJlY3Qgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiByeD0iMTgiIGZpbGw9IiMxZTNhNWYiLz48dGV4dCB4PSIxOCIgeT0iMjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2ZmZmZmZiIgbGV0dGVyLXNwYWNpbmc9Ii0wLjMiPllMPC90ZXh0Pjwvc3ZnPg==">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -47,6 +47,7 @@
   --navy-soft:#eef3f9;
   --teal:#0f766e;
   --teal-soft:#eefaf7;
+  --serif:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif;
   --sans:"Inter",-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
   --mono:ui-monospace,"SFMono-Regular",Consolas,Menlo,monospace;
   font-family:var(--sans);
@@ -71,7 +72,7 @@ svg{display:block;flex:none}
 .topbar{position:sticky;top:0;z-index:30;background:rgba(248,250,252,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .topbar-inner{max-width:1080px;margin:auto;padding:0 36px;height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .site-brand{display:inline-flex;align-items:baseline;gap:8px}
-.site-brand .en-mark{font-size:16px;font-weight:650;color:var(--ink);letter-spacing:-.02em}
+.site-brand .en-mark{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--ink);letter-spacing:-.02em}
 .site-brand .cn-mark{font-size:13.5px;color:var(--muted);font-weight:500}
 .nav-links{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:500;color:var(--ink2)}
 .nav-links a{display:inline-flex;align-items:center;gap:4px;padding:6px 0}
@@ -90,11 +91,11 @@ svg{display:block;flex:none}
 .avatar-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
 
 .profile-name{text-align:center;margin-bottom:10px}
-.profile-name h1{font-size:23px;line-height:1.22;font-weight:650;letter-spacing:-.025em;color:var(--ink)}
+.profile-name h1{font-family:var(--serif);font-size:27px;line-height:1.18;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
 .profile-name .subname{display:block;font-size:14px;color:var(--muted);margin-top:2px;font-weight:500;letter-spacing:.05em}
 html[lang^="zh"] .profile-name{display:flex;flex-direction:column-reverse}
-html[lang^="zh"] .profile-name .subname{font-size:22px;color:var(--ink);font-weight:650;letter-spacing:.06em;margin-top:0}
-html[lang^="zh"] .profile-name h1{font-size:13.5px;color:var(--muted);font-weight:500;letter-spacing:.01em;margin-top:2px}
+html[lang^="zh"] .profile-name .subname{font-family:var(--serif);font-size:26px;color:var(--ink);font-weight:600;letter-spacing:.06em;margin-top:0}
+html[lang^="zh"] .profile-name h1{font-family:var(--sans);font-size:13.5px;color:var(--muted);font-weight:500;letter-spacing:.01em;margin-top:2px}
 
 .role-pill{display:flex;justify-content:center;margin-bottom:18px}
 .role-pill span{font-size:11.8px;font-weight:600;color:var(--navy);background:var(--navy-soft);padding:4px 11px;border-radius:999px;white-space:nowrap}
@@ -118,7 +119,7 @@ html[lang^="zh"] .profile-name h1{font-size:13.5px;color:var(--muted);font-weigh
 /* Right main editorial stream */
 .main-col{display:flex;flex-direction:column;gap:42px;min-width:0}
 .section-title{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.section-title h2{font-size:19px;font-weight:650;letter-spacing:-.02em;color:var(--ink)}
+.section-title h2{font-family:var(--serif);font-size:25px;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
 .section-title::after{content:'';flex:1;height:1px;background:var(--line)}
 
 /* Minimalist About block */
@@ -142,7 +143,7 @@ html[lang^="zh"] .profile-name h1{font-size:13.5px;color:var(--muted);font-weigh
 .badge-year{background:var(--navy);color:#ffffff;font-variant-numeric:tabular-nums}
 .badge-venue{background:var(--teal-soft);color:var(--teal)}
 .badge-vol{font-size:12.5px;color:var(--muted);font-weight:500}
-.pub-title{font-size:17.5px;line-height:1.42;font-weight:600;color:var(--ink);margin-bottom:8px;letter-spacing:-.015em}
+.pub-title{font-family:var(--serif);font-size:20px;line-height:1.36;font-weight:600;color:var(--ink);margin-bottom:8px;letter-spacing:-.012em}
 .pub-title a:hover{color:var(--navy)}
 .pub-authors{font-size:13.8px;color:var(--ink2);margin-bottom:11px;line-height:1.55}
 .pub-authors b{color:var(--ink);font-weight:650;background:var(--navy-soft);padding:1px 5px;border-radius:4px}
@@ -172,7 +173,7 @@ html[lang^="zh"] .profile-name h1{font-size:13.5px;color:var(--muted);font-weigh
 .tl-item::before{content:'';position:absolute;left:-23px;top:24px;width:11px;height:11px;border-radius:50%;background:var(--surface);border:2.5px solid var(--navy)}
 .tl-item.past::before{border-color:var(--teal)}
 .tl-header{display:flex;align-items:baseline;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin-bottom:4px}
-.tl-school{font-size:16.5px;font-weight:650;color:var(--ink);letter-spacing:-.015em}
+.tl-school{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--ink);letter-spacing:-.012em}
 .tl-dates{font-size:12.2px;font-weight:600;color:var(--navy);background:var(--navy-soft);padding:2px 9px;border-radius:999px;font-variant-numeric:tabular-nums}
 .tl-item.past .tl-dates{color:var(--teal);background:var(--teal-soft)}
 .tl-degree{font-size:14.2px;font-weight:550;color:var(--ink2);margin-bottom:2px}
